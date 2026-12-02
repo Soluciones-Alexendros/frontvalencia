@@ -476,7 +476,7 @@ FRONT Valencia usa tema oscuro como **configuración por defecto**. No hay toggl
 2. Discusión técnica.
 3. Implementación en rama de feature.
 4. Verificación visual en todos los breakpoints y temas.
-5. Actualización de `DESIGN.md`.
+5. Actualización de este documento (`docs/design.md`).
 
 ---
 

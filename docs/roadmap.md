@@ -33,7 +33,7 @@ Auditoría    Arquitectura    CMS    Calidad   CI/CD    SEO
 
 > Estado a día de hoy. Snapshot de lo que queda antes de publicar en el dominio
 > definitivo. El detalle de datos que dependen del cliente vive en
-> [`TODO.md`](./todo.md) (sección _Pendientes de Cliente_).
+> [`docs/todo.md`](./todo.md) (sección _Pendientes de Cliente_).
 
 | #   | Tarea                                                                   | Prioridad | Depende de | Estado               |
 | --- | ----------------------------------------------------------------------- | --------- | ---------- | -------------------- |
