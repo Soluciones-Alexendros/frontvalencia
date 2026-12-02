@@ -12,5 +12,10 @@
 | [guides/desarrollo.md](./guides/desarrollo.md)       | Arranque local y PR       |
 | [guides/calidad.md](./guides/calidad.md)             | Coverage y jobs de CI     |
 | [runbooks/ci-release.md](./runbooks/ci-release.md)   | Fallos de CI y Changesets |
+| [design.md](./design.md)                             | Sistema de diseño         |
+| [faq.md](./faq.md)                                   | Preguntas frecuentes      |
+| [roadmap.md](./roadmap.md)                           | Hoja de ruta              |
+| [todo.md](./todo.md)                                 | Pendientes                |
+| [phase-0-report.md](./phase-0-report.md)             | Informe de fase 0         |
 
 En la raíz: [README.md](../README.md), [AGENTS.md](../AGENTS.md), [ARCHITECTURE.md](../ARCHITECTURE.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [SECURITY.md](../SECURITY.md).
