@@ -71,6 +71,9 @@ apps/web/assets/raw/
 package.old.json
 .vercel
 
+# developer tools (local)
+.grok/
+
 # local pnpm store (no se commitea)
 .pnpm-store/
 
