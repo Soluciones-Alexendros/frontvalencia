@@ -71,5 +71,8 @@ apps/web/assets/raw/
 package.old.json
 .vercel
 
+# local pnpm store (no se commitea)
+.pnpm-store/
+
 # Playwright MCP artifacts
 .playwright-mcp/
