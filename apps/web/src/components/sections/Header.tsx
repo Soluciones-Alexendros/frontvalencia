@@ -157,7 +157,7 @@ export default function Header({ lang, isHome = false }: Props) {
         <div className="flex items-center gap-4 shrink-0">
           <a
             href={otherLangHref}
-            className="text-xs font-bold uppercase tracking-[0.2em] text-concrete-400 hover:text-text-primary transition-colors px-2 py-3"
+            className="text-xs font-bold uppercase tracking-[0.2em] text-text-muted hover:text-text-primary transition-colors px-2 py-3"
             aria-label={lang === 'es' ? 'Switch to English' : 'Cambiar a español'}
           >
             {lang === 'es' ? 'EN' : 'ES'}
