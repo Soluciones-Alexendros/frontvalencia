@@ -73,6 +73,7 @@ package.old.json
 
 # developer tools (local)
 .grok/
+.cursor/
 
 # local pnpm store (no se commitea)
 .pnpm-store/
